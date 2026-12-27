@@ -10,7 +10,7 @@
 | OpenH264 | `https://github.com/cisco/openh264.git` | `d6f1960cdd746f6dc2702d90a4162d483b932782` | 已下载，待深入分析 |
 | x264 | `https://code.videolan.org/videolan/x264.git` | `0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee` | 已下载，待深入分析 |
 | x265 | `https://bitbucket.org/multicoreware/x265_git.git` | `b81f650e21e8aacbe6a9ad04ce14aefc05b932c6` | 已下载，待深入分析 |
-| AOM AV1 | `https://aomedia.googlesource.com/aom.git` | 待获取 | 官方 Git 服务连接失败，后续重试或使用官方发布源码包 |
+| AOM AV1 | `https://aomedia.googlesource.com/aom.git`，官方发布源码包 `libaom-3.15.1` | 上游发布包 `libaom-3.15.1`，本地导入 `05614d87288d534e54d0f1fc918d3d6e094d6411` | 已获取发布源码包，完成 libaom API 与编码流水线首篇分析。官方 Git 服务仍无法连接，未记录上游 Git commit |
 
 ## 研究约束
 

@@ -387,3 +387,32 @@ WebRTC 第二篇专题《RTP/RTCP 反馈状态机与 RTX-FEC》已完成源码�
 - `source/_posts/04-WebRTC/04-时间戳与同步/01-WebRTC RTP-NTP 时间戳与视频同步.md`
 
 两篇文章均使用 WebRTC commit `bec03ed3519f28e587be0ba6119a2c153185cf72`，`npx hexo generate` 成功生成 100 个文件，`git diff --check` 通过。文章覆盖的后续未完成范围包括接收端 NACK 生成、PacketHistory、视频 Jitter Buffer、音频 NetEq 和完整 A/V render 调度。
+
+### 新增源码与语言专题
+
+已新增并完成静态源码分析：
+
+- WebRTC 接收端 NACK、发送端 `RtpPacketHistory` 与 RTX 重传
+- WebRTC 视频 `PacketBuffer`、`FrameBuffer` 与可解码帧调度
+- Python 解释器、模块导入与包结构，验证基线为 CPython 3.13.3
+- x264 API、Lookahead 与 H.264 编码流水线，源码 commit `0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee`
+- x265 API、参数配置与 HEVC 编码流水线，源码 commit `b81f650e21e8aacbe6a9ad04ce14aefc05b932c6`
+- AOM AV1 libaom API、编码上下文与输出流水线，基于 `libaom-3.15.1` 发布源码包，本地导入 commit `05614d87288d534e54d0f1fc918d3d6e094d6411`
+
+AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码包完成分析，并在源码清单中明确证据边界。
+
+### 第二批专题交付
+
+已完成并通过 Hexo 生成检查的新增文章：
+
+- WebRTC 接收端 NACK、发送端 `RtpPacketHistory` 与 RTX 重传
+- WebRTC 视频 `PacketBuffer`、`FrameBuffer` 与可解码帧调度
+- WebRTC 音频 NetEq、抖动缓冲与播放调度
+- Python 解释器、模块导入与包结构
+- x264 API、Lookahead 与 H.264 编码流水线
+- x265 API、参数配置与 HEVC 编码流水线
+- AOM AV1 libaom API、编码上下文与输出流水线
+- LiveKit Server、Room、Participant、Track 与事件模型
+- Rust 编译模型、Cargo 程序结构与所有权基础
+
+源码基线分别记录在文章和 `docs/research/project-source-manifest.md`。Rust 使用本机 stable `rustc 1.93.1`、Cargo `1.93.1` 验证，Python 使用 CPython `3.13.3` 验证，LiveKit Server 单测因首次下载 Go 依赖访问 `proxy.golang.org` 超时未进入编译，文章已记录该限制。
