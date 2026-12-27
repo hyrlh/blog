@@ -336,3 +336,5 @@
 用户确认 `AGENTS.md` 是整个工程的通用知识拆分规范，不局限于 C++。已补充 Rust、Python、WebRTC、LiveKit、OpenH264、x264、x265、AOM AV1 的一级知识域规划，并新增全局《知识体系总览》和各知识域总览母篇。
 
 验证结果：Hexo 生成 86 个文件，8 个新增知识域分类均已生成，站点发布列表包含全局导航、C++、Rust、Python、WebRTC、LiveKit 和编解码项目总览。
+
+多知识域扩展提交为 `4f89cef`，已推送到 `main`。
