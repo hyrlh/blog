@@ -424,3 +424,7 @@ AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码�
 ### OpenH264 专题
 
 已新增 `OpenH264 Encoder-Decoder API、SPS-PPS、NALU 与基本帧流`，源码基线为 `d6f1960cdd746f6dc2702d90a4162d483b932782`。已使用 Homebrew OpenH264 2.7.0 完成 16x16 I420 编码、NAL 拼接、解码和输出帧烟测。源码仓库本地构建因 blobless partial clone 缺少 `codec/*/targets.mk` 等文件，在构建前失败，文章已明确该验证限制。
+
+### Python 对象模型专题
+
+已新增《Python 对象模型、数据模型与类型系统》，以 CPython 3.13.3 为验证基线，覆盖属性查找、描述器、函数绑定、MRO、`super()`、`__slots__`、特殊方法、ABC、Protocol、dataclass 和类型注解边界。
