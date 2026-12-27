@@ -51,3 +51,8 @@ LiveKit 知识域区分 Server、客户端 SDK、前端房间体验、后端集�
 ## 当前状态
 
 该知识域已建立目录和输出路线，后续按需求继续产出详细母篇和专题篇。
+
+## 已发布专题
+
+- [LiveKit Server、Room、Participant、Track 与事件模型](./01-Server-Room-Participant-Track/01-LiveKit%20Server、Room、Participant、Track%20与事件模型/)
+- [LiveKit JS SDK Room、RTCEngine 与发布订阅状态机](./02-JS-SDK-房间状态与媒体订阅/01-LiveKit%20JS%20SDK%20Room、RTCEngine%20与发布订阅状态机/)
