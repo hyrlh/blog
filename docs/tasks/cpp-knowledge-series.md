@@ -378,3 +378,12 @@ WebRTC 大章节中的“RTP/RTCP、编解码协商和同步”拆为三个专�
 WebRTC 源码专题提交为 `4841c07`，已推送到 `main`。AOM 官方 Git 服务当前仍无法连接，已记录为待重试项。
 
 WebRTC 第二篇专题《RTP/RTCP 反馈状态机与 RTX-FEC》已完成源码路径分析和 Hexo 生成验证，继续使用提交 `bec03ed3519f28e587be0ba6119a2c153185cf72` 作为证据快照。
+
+### WebRTC 源码专题进展
+
+已完成并验证两篇独立专题：
+
+- `source/_posts/04-WebRTC/03-SDP-编解码协商/01-WebRTC SDP 编解码协商与 RTP Header Extension.md`
+- `source/_posts/04-WebRTC/04-时间戳与同步/01-WebRTC RTP-NTP 时间戳与视频同步.md`
+
+两篇文章均使用 WebRTC commit `bec03ed3519f28e587be0ba6119a2c153185cf72`，`npx hexo generate` 成功生成 100 个文件，`git diff --check` 通过。文章覆盖的后续未完成范围包括接收端 NACK 生成、PacketHistory、视频 Jitter Buffer、音频 NetEq 和完整 A/V render 调度。
