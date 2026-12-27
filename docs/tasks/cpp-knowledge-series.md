@@ -436,3 +436,7 @@ AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码�
 ### x264 码率控制专题
 
 已新增《x264 码率控制、GOP 决策与 VBV 约束》，继续基于 commit `0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee` 分析 lookahead、slice type、CRF/ABR/CQP、VBV buffer、宏块级 QP、B 帧和直播调参边界。
+
+### x265 CTU/WPP 专题
+
+已新增《x265 CTU、Tiles、WPP 与帧内帧间预测》，基于 commit `b81f650e21e8aacbe6a9ad04ce14aefc05b932c6` 分析 CTU、CU/PU/TU、Tiles、WPP、frame threads、FrameEncoder 和滤波依赖。
