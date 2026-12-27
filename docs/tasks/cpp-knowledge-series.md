@@ -416,3 +416,11 @@ AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码�
 - Rust 编译模型、Cargo 程序结构与所有权基础
 
 源码基线分别记录在文章和 `docs/research/project-source-manifest.md`。Rust 使用本机 stable `rustc 1.93.1`、Cargo `1.93.1` 验证，Python 使用 CPython `3.13.3` 验证，LiveKit Server 单测因首次下载 Go 依赖访问 `proxy.golang.org` 超时未进入编译，文章已记录该限制。
+
+### LiveKit 前端专题
+
+已新增 `LiveKit JS SDK Room、RTCEngine 与发布订阅状态机`，源码基线为 `livekit/client-sdk-js` commit `e2af19f5f17ea1005ddb998fe967da63027335e3`，package 版本 `2.26.3`。文章覆盖 CoreRoom 状态、RTCEngine 信令和 PeerConnection、sender reservation、事件缓冲、signal/full reconnect、Participant、TrackPublication、DataChannel 和前端排错。
+
+### OpenH264 专题
+
+已新增 `OpenH264 Encoder-Decoder API、SPS-PPS、NALU 与基本帧流`，源码基线为 `d6f1960cdd746f6dc2702d90a4162d483b932782`。已使用 Homebrew OpenH264 2.7.0 完成 16x16 I420 编码、NAL 拼接、解码和输出帧烟测。源码仓库本地构建因 blobless partial clone 缺少 `codec/*/targets.mk` 等文件，在构建前失败，文章已明确该验证限制。
