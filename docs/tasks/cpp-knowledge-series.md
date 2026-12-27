@@ -432,3 +432,7 @@ AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码�
 ### WebRTC ICE/DTLS 专题
 
 已新增《WebRTC ICE、STUN/TURN、DTLS-SRTP 与连接建立状态机》，源码基线为 `bec03ed3519f28e587be0ba6119a2c153185cf72`。文章覆盖 PeerConnection 初始化、JSEP transport、candidate gathering、candidate pair、connectivity checks、DTLS 握手、fingerprint、SRTP key export、ICE restart 和分层排错。
+
+### x264 码率控制专题
+
+已新增《x264 码率控制、GOP 决策与 VBV 约束》，继续基于 commit `0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee` 分析 lookahead、slice type、CRF/ABR/CQP、VBV buffer、宏块级 QP、B 帧和直播调参边界。
