@@ -440,3 +440,16 @@ AOM 官方 Git 服务在当前环境连接失败，已使用官方发布源码�
 ### x265 CTU/WPP 专题
 
 已新增《x265 CTU、Tiles、WPP 与帧内帧间预测》，基于 commit `b81f650e21e8aacbe6a9ad04ce14aefc05b932c6` 分析 CTU、CU/PU/TU、Tiles、WPP、frame threads、FrameEncoder 和滤波依赖。
+
+### 本轮全站验证
+
+本轮已累计发布 40 篇 Markdown 文章，覆盖 C++、Rust、Python、WebRTC、LiveKit、OpenH264、x264、x265 和 AOM AV1。新增总览页已链接到已发布专题。
+
+最终验证：
+
+- `npx hexo generate --silent` 成功。
+- `git diff --check` 通过。
+- `git status --short` 为空。
+- 所有本轮逻辑内容已提交并推送到 `origin/main`。
+
+源码型文章继续保留源码 commit、版本、验证命令和未验证范围。AOM 使用 `libaom-3.15.1` 官方发布源码包，OpenH264 本地完整构建仍受 partial clone 文件缺失限制，LiveKit Server Go 单测仍受依赖下载网络超时限制。
