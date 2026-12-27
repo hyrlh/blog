@@ -63,3 +63,6 @@ WebRTC 知识域覆盖协议、浏览器、原生 SDK、服务端和网络诊断
 - [ICE、STUN/TURN、DTLS-SRTP 与连接建立状态机](./08-ICE-DTLS-连接建立/01-WebRTC%20ICE、STUN-TURN、DTLS-SRTP%20与连接建立状态机/)
 - [PeerConnection、Track、Sender、Receiver 与 DataChannel](./05-PeerConnection-Track-Sender-Receiver-DataChannel/01-WebRTC%20PeerConnection、Track、Sender、Receiver%20与%20DataChannel/)
 - [拥塞控制、带宽估计、NACK、PLI 与 FEC](./06-拥塞控制-带宽估计-NACK-PLI-FEC/01-WebRTC%20拥塞控制、带宽估计、NACK、PLI%20与%20FEC/)
+- [SFU、MCU、级联与多方会议架构](./07-SFU-MCU-级联-多方会议/01-WebRTC%20SFU、MCU、级联与多方会议架构/)
+- [浏览器、原生 SDK、服务端与网络诊断边界](./08-浏览器-原生SDK-服务端诊断/01-WebRTC%20浏览器、原生%20SDK、服务端与网络诊断边界/)
+- [性能、抓包、日志、互操作性与故障排查](./09-性能-抓包-日志-互操作排错/01-WebRTC%20性能、抓包、日志、互操作性与故障排查/)
