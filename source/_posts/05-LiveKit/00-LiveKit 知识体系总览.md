@@ -61,3 +61,4 @@ LiveKit 知识域区分 Server、客户端 SDK、前端房间体验、后端集�
 - [Token、鉴权、API、Webhook 与服务端集成](./06-Token与服务端集成/01-LiveKit%20Token、鉴权、API、Webhook%20与服务端集成/)
 - [后端部署、Redis、云原生与监控扩展](./08-部署Redis与监控/01-LiveKit%20后端部署、Redis、云原生与监控扩展/)
 - [性能、网络、日志、版本兼容与故障排查](./09-性能网络与排错/01-LiveKit%20性能、网络、日志、版本兼容与故障排查/)
+- [SFU、转发、录制、Ingress、Egress 与代理](./05-SFU转发录制与代理/01-LiveKit%20SFU、转发、录制、Ingress、Egress%20与%20代理/)
