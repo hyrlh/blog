@@ -44,3 +44,7 @@
 - `source/_posts/01-C++/01-C++ 基本数据类型.md`
 - `AGENTS.md`
 - `docs/tasks/cpp-knowledge-series.md`
+
+## 后续要求
+
+用户确认版本演进需要作为 C++ 系列的重点内容，并要求十个模块各自作为知识总纲中的一级大章节。`AGENTS.md` 已补充版本矩阵、草案状态、验证环境、模块交付物和模块边界要求。
