@@ -11,6 +11,7 @@
 | x264 | `https://code.videolan.org/videolan/x264.git` | `0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee` | 已下载，待深入分析 |
 | x265 | `https://bitbucket.org/multicoreware/x265_git.git` | `b81f650e21e8aacbe6a9ad04ce14aefc05b932c6` | 已下载，待深入分析 |
 | AOM AV1 | `https://aomedia.googlesource.com/aom.git`，官方发布源码包 `libaom-3.15.1` | 上游发布包 `libaom-3.15.1`，本地导入 `05614d87288d534e54d0f1fc918d3d6e094d6411` | 已获取发布源码包，完成 libaom API 与编码流水线首篇分析。官方 Git 服务仍无法连接，未记录上游 Git commit |
+| FFmpeg | `https://git.ffmpeg.org/ffmpeg.git`，官方发布源码包 `ffmpeg-9.1` | release `9.1`，tag `n9.1`，peeled commit `74e4393595cf2b5857f0da925c4e0dd74ea306e5`，源码包 SHA-256 `1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433` | 已获取 `.research/ffmpeg-9.1` 并完成禁用程序/文档/网络的 shared-library 构建，开始架构与 libav* 专题分析。GPG 签名尚未验证 |
 
 ## 研究约束
 
