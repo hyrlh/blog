@@ -156,6 +156,7 @@ make -j2
 make fate
 pkg-config --modversion libavcodec
 nm -gU lib/libavcodec.*  # macOS 示例
+pkg-config --cflags --libs libavformat libavcodec libavutil
 ```
 
 具体命令会受操作系统、构建系统和外部依赖影响。未安装的工具不能写成已通过。
