@@ -33,6 +33,7 @@
 - [x] 创建 FFmpeg 知识体系总览
 - [x] 创建整体架构、代码布局与构建系统首篇
 - [x] 创建 `ffmpeg`、`ffprobe`、`ffplay` 与 libav* API 第二章
+- [x] 创建 Demux/Mux、Codec、FilterGraph、重采样、协议、容器、性能和集成的第 3-10 章
 
 ## 构建验证
 
@@ -45,3 +46,7 @@ make -j2
 ```
 
 命令成功生成 libavutil、libavcodec、libavformat、libavfilter、libavdevice、libswresample 和 libswscale 动态库。未完成 FATE 全量测试、硬件加速矩阵、网络协议回环和 GPG 签名验证。
+
+## 第 3-10 章交付
+
+已完成剩余八个一级章节文章，覆盖 demux/mux/AVIO、编解码与硬件加速、FilterGraph、重采样与缩放、协议设备与实时传输、字幕/metadata/side data/容器、性能调试排错、版本 ABI 和工程集成。
