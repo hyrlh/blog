@@ -66,6 +66,7 @@ FFmpeg 的开发主线、release branch 和发行包可能存在差异。文章�
 ## 已发布专题
 
 - [FFmpeg 整体架构、代码布局与构建系统](./01-架构与构建/01-FFmpeg%20整体架构、代码布局与构建系统/)
+- [FFmpeg ffmpeg、ffprobe、ffplay 与 libav* API](./02-CLI与libavAPI/01-FFmpeg%20ffmpeg、ffprobe、ffplay%20与%20libav%20API/)
 
 ## 后续拆分方向
 

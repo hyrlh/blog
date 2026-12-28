@@ -32,6 +32,7 @@
 - [x] 完成 macOS AArch64 最小 shared-library 构建
 - [x] 创建 FFmpeg 知识体系总览
 - [x] 创建整体架构、代码布局与构建系统首篇
+- [x] 创建 `ffmpeg`、`ffprobe`、`ffplay` 与 libav* API 第二章
 
 ## 构建验证
 
